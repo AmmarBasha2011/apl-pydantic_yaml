@@ -1,0 +1,39 @@
+{
+ "lib": "pydantic_yaml",
+ "top": "pydantic_yaml",
+ "roots": [
+  "pydantic_yaml"
+ ],
+ "title": "مكتبة pydantic_yaml — مكتبة pydantic_yaml للغة APL للغة APL",
+ "funcs": 15,
+ "consts": 0,
+ "mods": [
+  "pydantic_yaml",
+  "pydantic_yaml.examples.base_models",
+  "pydantic_yaml.examples.common"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 2,
+ "names_added": 13,
+ "names_published_name_taken": 0,
+ "published_table": "/tmp/fix/pydantic_yaml_published.json",
+ "func_items": {
+  "بيدانتيك_يكسامبليس_أساس_موديلس_A": "pydantic_yaml.examples.base_models.A",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_B": "pydantic_yaml.examples.base_models.B",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_ريكورسيف": "pydantic_yaml.examples.base_models.Recursive",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_سيكريت_تست_موديل": "pydantic_yaml.examples.base_models.SecretTstModel",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_سيكريت_تست_موديل_دومبابل": "pydantic_yaml.examples.base_models.SecretTstModelDumpable",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_كوستوم_روت_قائمة_نص": "pydantic_yaml.examples.base_models.CustomRootListStr",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_كوستوم_روت_قائمة_نص_موديل_موديفي_جسون_ستشيما": "pydantic_yaml.examples.base_models.CustomRootListStr.model_modify_json_schema",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_كوستوم_روت_قائمة_وبج": "pydantic_yaml.examples.base_models.CustomRootListObj",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_كوستوم_روت_قائمة_وبج_موديل_موديفي_جسون_ستشيما": "pydantic_yaml.examples.base_models.CustomRootListObj.model_modify_json_schema",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_كومينتيد_موديل": "pydantic_yaml.examples.base_models.CommentedModel",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_وسيس_ريفس": "pydantic_yaml.examples.base_models.UsesRefs",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_يمبتي": "pydantic_yaml.examples.base_models.Empty",
+  "بيدانتيك_يكسامبليس_أساس_موديلس_يملك_ينومس": "pydantic_yaml.examples.base_models.HasEnums",
+  "بيدانتيك_يامل_يكسامبليس_كومون_مي_صحيح_ينوم": "pydantic_yaml.examples.common.MyIntEnum",
+  "بيدانتيك_يامل_يكسامبليس_كومون_مي_نص_ينوم": "pydantic_yaml.examples.common.MyStrEnum"
+ },
+ "const_items": {}
+}
