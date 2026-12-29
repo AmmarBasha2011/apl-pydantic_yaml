@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pydantic_yaml للغة APL
 
 مكتبة pydantic_yaml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydantic_yaml`.
